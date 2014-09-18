@@ -30,7 +30,7 @@ I used springs to secure the enclosure on the fan. There weren't any issues with
 
 <a href="http://s859.photobucket.com/user/lampnick67/media/fsm_zpsa492a881.png.html" target="_blank"><img src="http://i859.photobucket.com/albums/ab154/lampnick67/fsm_zpsa492a881.png" width="650" alt=" photo fsm_zpsa492a881.png"/></a>
 
-As mentioned above, we need to know at what position the switch is in order to provide the right angle to the servo for the switch to transition. For that we need a finite state machine (If you don't know what a state machine is, Mathworks has some very nice [videos](http://www.mathworks.com/videos/understanding-state-machines-what-are-they-1-of-4-90488.html) on the topic that can help you understand.) We press a button on the remote, and we cause a state transition (speed change) and a side-effect (the servo rotation).
+As mentioned above, we need to know at what position the switch is in order to provide the right angle to the servo for the switch to transition. For that we need a finite state machine (if you don't know what a state machine is, Mathworks has some very nice [videos](http://www.mathworks.com/videos/understanding-state-machines-what-are-they-1-of-4-90488.html) on the topic that can help you understand.) Whenever we press a button on the remote, and we cause a state transition (speed change) and a side-effect (the servo rotation).
 
 Having defined the state machine, from there on things are pretty simple. All we have to do is implement the state machine (`transition` function) and the servo interface (`setSpeed` function).
 
@@ -38,4 +38,4 @@ Having defined the state machine, from there on things are pretty simple. All we
 
 You can see how the system performs, [here](https://www.youtube.com/watch?v=_2cOVIHtIOk). You can clone the [project](https://codebender.cc/sketch:49068) directly at codebender.
 
-That's all. I hope you found this project useful.
+That's all. I hope you find this project useful.
