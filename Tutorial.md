@@ -20,7 +20,7 @@ The MOSFET I used is a STP16NF06 which is an overkill. We only need to sink at w
 
 For the remote operation I used [this](https://www.sparkfun.com/products/10266) IR receiver, and [this](https://www.sparkfun.com/products/11759) IR remote. You don't need to know anything about IR communication. You just need to know that there is [this](https://github.com/pAIgn10/IRRemoteControl) library that simplifies things. While assembling, pay attention to which the 5V and GND pins of the receiver are... I mixed them, and I burned a receiver.
 
-<a href="http://s859.photobucket.com/user/lampnick67/media/schematic_zps47d7f774.png.html" target="_blank"><img src="http://i859.photobucket.com/albums/ab154/lampnick67/schematic_zps47d7f774.png" width="600" alt=" photo schematic_zps47d7f774.png"/></a>
+<a href="http://s859.photobucket.com/user/lampnick67/media/schematic_zpso8zpnptg.png.html" target="_blank"><img src="http://i859.photobucket.com/albums/ab154/lampnick67/schematic_zpso8zpnptg.png" width="600" alt=" photo schematic_zpso8zpnptg.png"/></a>
 
 Take a perfboard, solder everything together, and the hardware is ready.
 
